@@ -34,7 +34,11 @@ A separate edition supports assignment creation, private analytical and simulati
 4. Examine the inventory, cost and service results.
 5. For a course assignment, select Student, load the assignment JSON supplied by your instructor and follow its instructions. Save the resulting submission JSON.
 
-Detailed guides will be added here before the formal release.
+## User documentation
+
+- [Quick start and parameter definitions](QUICK_START.md)
+- [Student assignment guide](STUDENT_GUIDE.md)
+- [Simulation model and metric definitions](MODEL_REFERENCE.md)
 
 ## Model scope
 
