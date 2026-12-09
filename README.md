@@ -8,7 +8,9 @@ Developed by Dr. Yariv N. Marmor, Braude College of Engineering, Karmiel, Israel
 
 ## Download
 
-The public distribution is being prepared. The tested development version is 0.6.0. Direct Windows executable downloads will appear in [GitHub Releases](https://github.com/YarivMarmor/Inventory-Lab/releases) once published.
+**[Download InventoryLab-Student.exe for Windows](https://github.com/YarivMarmor/Inventory-Lab/releases/latest/download/InventoryLab-Student.exe)**
+
+Current release: [v0.6.0](https://github.com/YarivMarmor/Inventory-Lab/releases/tag/v0.6.0). Download the EXE directly; no ZIP extraction is necessary.
 
 No Python installation is required for the Windows executable.
 
