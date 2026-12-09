@@ -4,7 +4,7 @@ Inventory Lab is an educational desktop simulator for stochastic (R,Q) inventory
 
 ## 1. Install and open
 
-Windows: the public student executable will be available from [GitHub Releases](https://github.com/YarivMarmor/Inventory-Lab/releases) once published. Open the downloaded EXE; no Python installation is needed.
+Windows: [Download InventoryLab-Student.exe](https://github.com/YarivMarmor/Inventory-Lab/releases/latest/download/InventoryLab-Student.exe). Open the downloaded EXE; no Python installation is needed.
 
 - Students: InventoryLab-Student.exe. Choose Free Lab for independent practice or Student to load a course assignment.
 - Instructors: InventoryLab-Instructor.exe. Keep this edition and the instructor source private if students should not have access to optimization.
