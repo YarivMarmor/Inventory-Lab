@@ -1,2 +1,49 @@
-# Inventory-Lab
-Interactive educational software for stochastic inventory management, simulation, policy comparison and academic assessment.
+# Inventory Lab
+
+**Interactive educational software for stochastic inventory management**
+
+Inventory Lab is a Windows desktop teaching tool for exploring the dynamics of an (R,Q) replenishment policy under uncertain demand and lead times. It is designed for industrial engineering, operations management and related courses.
+
+Developed by Dr. Yariv N. Marmor, Braude College of Engineering, Karmiel, Israel.
+
+## Download
+
+The public distribution is being prepared. The tested development version is 0.6.0. Direct Windows executable downloads will appear in [GitHub Releases](https://github.com/YarivMarmor/Inventory-Lab/releases) once published.
+
+No Python installation is required for the Windows executable.
+
+## Student edition
+
+- Animated inventory and replenishment simulation.
+- Constant, Uniform and Normal demand and lead-time inputs.
+- Adjustable reorder point R, order quantity Q, initial stock and cost parameters.
+- Inventory trajectories, demand and lead-time histograms, cost and service measures.
+- Paired policy comparisons with repeated simulation runs and confidence intervals.
+- Course assignment loading and submission export.
+- Daily history export to CSV.
+
+## Instructor edition
+
+A separate edition supports assignment creation, private analytical and simulation-based reference policies, submission verification, common-seed evaluation, class ranking and graphical analysis. It is not included in the public student download. Instructors interested in using it may contact the developer.
+
+## Getting started
+
+1. Open the Student executable and select Free Lab for independent practice.
+2. Set the demand distribution, lead-time distribution, R, Q, initial inventory, cost parameters, simulation horizon and seed.
+3. Select Run, Step or Fast run to end.
+4. Examine the inventory, cost and service results.
+5. For a course assignment, select Student, load the assignment JSON supplied by your instructor and follow its instructions. Save the resulting submission JSON.
+
+Detailed guides will be added here before the formal release.
+
+## Model scope
+
+The simulator uses discrete daily review, integer demand and lead times, and backorders rather than lost sales. Inventory position is on-hand inventory plus outstanding replenishments minus backlog. Orders are placed while inventory position is at or below R. Policy cost excludes purchase cost and includes ordering, holding and backlog costs. Experiments are finite-horizon simulations without warm-up removal.
+
+The instructor analytical reference is a stationary approximation; the bounded simulation search is heuristic, not a guarantee of a global optimum. The student edition does not provide optimization recommendations.
+
+## Distribution and support
+
+The public repository is intended for documentation and student executable distribution; the development source and instructor edition remain private. Usage terms will be specified before formal release.
+
+For feedback and bug reports, use the [Issues page](https://github.com/YarivMarmor/Inventory-Lab/issues). Do not upload student submissions, personal identifiers, private keys or instructor profiles.
