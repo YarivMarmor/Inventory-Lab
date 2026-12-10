@@ -64,3 +64,17 @@ Open Compare policies / replications, specify an alternative R and Q and select 
 ## 7. Model limitations
 
 This simulator uses daily review, integer quantities, finite horizons and backorders. No warm-up is removed. The instructor analytical reference is a stationary approximation; simulation search is bounded and heuristic. Neither reference should be described as a proven global optimum of the finite-horizon simulator. Verification does not establish student identity.
+
+## Display size and accessibility
+
+The main window is divided into inputs on the left and the supply-chain animation, KPI cards, charts and statistics on the right. Maximize the window if needed. **Display size** offers Auto, 75%, 90%, 100%, 125%, 150%, 175% and 200%. Select **Fit** after changing monitors or window size to recalculate the automatic scale. The scale is not continuously recalculated during resizing. Use the vertical and horizontal scrollbars when the content exceeds the viewport; the mouse wheel scrolls vertically and Shift+wheel scrolls horizontally (outside input widgets).
+
+## First-run practice checklist
+
+Use Free Lab for the first experiment, without loading a course assignment. Enter the illustrative settings in the parameter table, use Step to observe a single day, Run to watch replenishments, and Pause to inspect the current state. Choose Fast run to end for a complete horizon. Switch between Inventory, Demand histogram, Lead time histogram and Costs. For Inventory and Costs, use the visible-series controls and history selector. Export daily CSV if you need the underlying observations. Reset before starting a new experiment with the same inputs. Changing parameters and starting a run also starts a new experiment.
+
+If your instructor supplied an assignment, switch to Student and follow the Student Guide instead. An assignment may disable policy comparison or lock input fields.
+
+## Download and version compatibility
+
+Check the version shown in the window title. Version 0.6.0 has a known assignment-loading defect in the student executable. Use version 0.6.1 or later for assessed assignments when available in the public Releases page. The corrected 0.6.1 development build has passed automated tests and a classroom workflow check; public publication is a separate step. If a browser blocks an executable, do not disable security protection; contact the instructor or developer for assistance.
