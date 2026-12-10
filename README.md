@@ -8,6 +8,8 @@ Developed by Dr. Yariv N. Marmor, Braude College of Engineering, Karmiel, Israel
 
 ## Download
 
+**Release notice:** The public v0.6.0 student executable has a known assignment-loading defect. The fix is included in development version 0.6.1, which has passed automated tests and classroom workflow validation. Do not use v0.6.0 for assessed assignments; the corrected public release is pending.
+
 **[Download InventoryLab-Student.exe for Windows](https://github.com/YarivMarmor/Inventory-Lab/releases/latest/download/InventoryLab-Student.exe)**
 
 Current release: [v0.6.0](https://github.com/YarivMarmor/Inventory-Lab/releases/tag/v0.6.0). Download the EXE directly; no ZIP extraction is necessary.
